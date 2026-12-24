@@ -1,26 +1,23 @@
 UMA FARWA — PORTFOLIO WEBSITE
 
 Files:
-- index.html: website structure and content
-- style.css: dark black & purple responsive styling
-- script.js: mobile menu, reveal animations, active navigation, contact email action
+- index.html
+- style.css
+- script.js
 
-HOW TO PREVIEW:
-1. Extract the ZIP.
-2. Open index.html in a browser.
+HOW TO UPDATE YOUR GITHUB PAGES WEBSITE (PHONE):
+1. Download and extract this ZIP file.
+2. Open your GitHub repository:
+   https://github.com/umafarwa43-jpg/uma-farwa-portfolio
+3. Tap Add file > Upload files.
+4. Upload index.html, style.css, and script.js from the extracted folder.
+5. If GitHub asks to replace existing files, confirm the replacement.
+6. Add a commit message such as "Update portfolio design" and tap Commit changes.
+7. Wait a few minutes, then refresh:
+   https://umafarwa43-jpg.github.io/uma-farwa-portfolio/
 
-HOW TO PUBLISH WITH GITHUB PAGES:
-1. Create a GitHub repository (for example: uma-farwa-portfolio).
-2. Upload index.html, style.css, and script.js to the repository root.
-3. Open repository Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select the main branch and /(root), then Save.
+This design is inspired by the general layout of a modern developer portfolio, not a copied template.
+Only supplied education, skills, and project details are included. No work experience, dates, or certificates have been invented.
 
-BEFORE PUBLISHING, PERSONALIZE THESE PLACEHOLDERS:
-- Replace [your.email@example.com] in index.html with your public contact email.
-- Replace recipient = 'your.email@example.com' in script.js with the same email.
-- Update university, education dates, certifications, and experience.
-- Replace sample project cards with your real projects and links.
-- Skill bar widths are design placeholders; adjust them to match your actual skills.
-
-The contact form uses mailto: and opens the visitor's email app; it does not send messages to a server.
+Contact: manobilalbilal107@gmail.com
+GitHub: https://github.com/umafarwa43-jpg
